@@ -11,6 +11,8 @@ Ik ben begonnen met een uitgebreide briefing met Menno Bohemen, onze opdrachtgev
 
 Na ons gesprek hebben wij samen een gedetailleerde briefing opgesteld waarin alle belangrijke punten zijn samengevat die Menno heeft benadrukt. Hier volgt een samenvatting:
 
+### Opdrachtomschrijving:
+BNR nieuwsradio heeft de opdracht gegeven om een nieuwe landingspagina te bouwen voor hun nieuwe radiostation, BNR business beats. 
 
 
 
