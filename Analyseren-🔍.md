@@ -12,8 +12,18 @@ Ik ben begonnen met een uitgebreide briefing met Menno Bohemen, onze opdrachtgev
 Na ons gesprek hebben wij samen een gedetailleerde briefing opgesteld waarin alle belangrijke punten zijn samengevat die Menno heeft benadrukt. Hier volgt een samenvatting:
 
 ### Opdrachtomschrijving:
-BNR nieuwsradio heeft de opdracht gegeven om een nieuwe landingspagina te bouwen voor hun nieuwe radiostation, BNR business beats. 
+BNR nieuwsradio heeft de opdracht gegeven om een nieuwe landingspagina te bouwen voor hun nieuwe radiostation, BNR business beats. Het doel is om de gebruikers de ervaring te bieden om muziek te luisteren die aansluit bij hun doelgroep, terwijl ze tegelijkertijd op de hoogte blijven van het laatste nieuws van BNR. Dit project wordt nu uitgevoerd omdat BNR opzoek is naar innovatieve manieren om hun content aan te bieden en hun luisterpubliek te vergroten.
 
+### Doelstelling
+Het doel van dit project is om een landingspagina te bouwen die de luisteraars van BNR business beats een aangename en informatieve ervaring biedt. Deze pagina moet voldoen aan de behoeften van de doelgroep, bestaande uit: ondernemers, zakelijke beslissers, consumenten & professionals, die tijdens het luisteren naar muziek ook geïnteresseerd zijn in het laatste zakelijke nieuws. Door een duidelijke en gebruiksvriendelijke interface te bieden, is het doel om de betrokkenheid van de gebruikers te verhogen en zo ook de luistertijd. Dit is een strategie om zo hun bereik te vergroten en hun positie als zakelijk nieuwsmerk te versterken.
+
+### Oplevering
+De oplevering omvat een responsive landingspagina waar gebruikers naar BNR business beats kunnen luisyeren en tegelijkertijd het laaste nieuws van BNR kunnen bekijken. De pagina moet voldoen aan de BNR huisstijl en gebruik maken van de gegeven logo's, kleuren en fonts. Specifieke functionaliteiten omvatten een muziekplayer voor BNR business beats en als extra opdrachten de integratie van de laatste 50 nieuwsartikelen van BNR.nl en de optie om te schakelen tussen BNR business beats en de reguliere BNR strean. De pagina moet consistent zijn met de merkidentiteit van BNR.
+
+Hier een link naar de volledige debriefing:
+#
+
+Schakel door naar de interface audit:  
 
 
 
