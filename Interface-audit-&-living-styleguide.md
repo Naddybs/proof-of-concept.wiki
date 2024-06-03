@@ -1,2 +1,2 @@
-# # Interface audit & living styleguide - BNR-BB
+# `Interface audit & living styleguide `
 
