@@ -9,7 +9,10 @@ _Tijdens deze fase richt ik me op het begrijpen van de behoeften en verwachtinge
 
 Ik ben begonnen met een uitgebreide briefing met Menno Bohemen, onze opdrachtgever bij BNR nieuwsradio. Tijdens dit gesprek hebben we doelen, vereisten en verwachtingen van het project doorgenomen. Ik heb vooraf vragen genoteerd die ik heb kunnen stellen tijdens dit gesprek. Het was belangrijk om duidelijk begrip te krijgen van wat er van ons wordt verwacht.
 
-Na ons gesprek hebben wij samen een gedetailleerde briefing opgesteld waarin alle belangrijke punten zijn samengevat die Menno heeft benadrukt. 
+Na ons gesprek hebben wij samen een gedetailleerde briefing opgesteld waarin alle belangrijke punten zijn samengevat die Menno heeft benadrukt. Hier volgt een samenvatting:
+
+briefing.pdf
+
 
 
 
