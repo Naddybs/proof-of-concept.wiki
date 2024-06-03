@@ -6,6 +6,10 @@ _In de analysefase van het BNR Business Beats project heb ik gekeken naar de eis
 ### Briefing ❥ **03-06-2024**
 Ik en een paar medestudenten zijn betrokken bij het bouwen van een nieuwe landingspagina. Deze pagina moet gebruikers de mogelijkheid bieden om te luisteren naar BNR business beats en tegelijkertijd het laatste nieuws van BNR te bekijken.
 
-Ik ben begonnen met een uitgebreide briefing met Menno Bohemen, onze opdrachtgever bij BNR nieuwsradio. Tijdens dit gesprek hebben we doelen, vereisten en verwachtingen van het project doorgenomen. Het was belangrijk om duidelijk begrip te krijgen van wat er van ons wordt verwacht. 
+Ik ben begonnen met een uitgebreide briefing met Menno Bohemen, onze opdrachtgever bij BNR nieuwsradio. Tijdens dit gesprek hebben we doelen, vereisten en verwachtingen van het project doorgenomen. Ik heb vooraf vragen genoteerd die ik heb kunnen stellen tijdens dit gesprek. Het was belangrijk om duidelijk begrip te krijgen van wat er van ons wordt verwacht.
+
+
+
+
 
 
