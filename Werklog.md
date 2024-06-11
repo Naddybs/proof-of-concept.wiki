@@ -9,3 +9,6 @@
 
 ***
 
+
+### 07-06-2024
+- Code design review met teamgenoten en medestudenten
