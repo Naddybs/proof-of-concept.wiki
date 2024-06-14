@@ -12,10 +12,11 @@ Gebruikerstesten zijn tijdens het bouwen van je website van cruciaal belang. Dez
 
 Het hoofddoel van deze gebruikerstest is om de gebruiker te laten interacteren met mijn webpagina en te beoordelen of mijn eindresultaat voldoet aan de behoeften van de gebruiker. Specifiek wil ik weten of de gebruiker het doel van de webpagina begrijpt, en of de webpagina gemakkelijk te navigeren is.
 
-`Scenario`
+`Scenario:`
+
 Je bent een frequente luisteraar van BNR en je houdt ervan om op de hoogte te blijven van het laatste nieuws. Je houdt er alleen niet van om constant naar het nieuws te luisteren en houdt ook van het luisteren naar muziek. 
 
-`Feedback vragen`
+`Feedback vragen:`
 
 - Heb je het hoofddoel van de website kunnen vaststellen?
 - Was het makkelijk om de live radio en de nieuwsberichten te vinden en te gebruiken?
