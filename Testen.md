@@ -23,3 +23,6 @@ Je bent een frequente luisteraar van BNR en je houdt ervan om op de hoogte te bl
 - Vond je de website eenvoudig te navigeren?
 - Begrijp je waar elk deel van de website over gaat en vind je de inhoud logisch en consistent?
 - Heb je het gevoel dat je de muziek en het nieuws gemakkelijk kunt combineren zonder te hoeven overschakelen naar een andere zender?
+
+
+***
