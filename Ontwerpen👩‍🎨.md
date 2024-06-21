@@ -8,6 +8,7 @@ _zie living styleguide_
 
 ### Ontwerpprincipes:
 <details><summary>Zie ontwerpprincipes</summary>
+
 `Huisstijl`
 
 Bij het ontwerpen houd ik rekening met de huisstijl van BNR. Ik gebruik dus consistente kleuren en andere stijlelementen die overeenkomen met de visuele identiteit van BNR.
@@ -20,6 +21,7 @@ Tijdens het ontwerpen houd ik rekening met dat de core functionality (muziek pla
 
 Toegankelijkheid staat centraal in mijn ontwerpproces. De kleuren die ik gebruik moeten voldoende contrast hebben tussen tekst en achtergrond. 
 </details>
+
 ## Ontwerpmethode
 
 ### Hi-fi & lo-fi schetsen
