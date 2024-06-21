@@ -10,12 +10,18 @@ _zie living styleguide_
 ### Hi-fi & lo-fi schetsen
 > In mijn ontwerpproces maak ik gebruik van zowel hi-fi als lo-fi schetsen.
 
+`Lo-fi schetsen`
+
 Ik ben allereerst begonnen met lo-fi schetsen te maken. Dit heb ik gedaan om snel ideeën te genereren en verschillende lay-out opties te verkennen om een beeld te krijgen van de basisstructuur van de pagina. Dit heb ik gedaan aan de hand van verschillende schermformaten.
 
 <img width="700" alt="Schermafbeelding 2024-06-21 om 17 15 12" src="https://github.com/Naddybs/proof-of-concept/assets/144009698/84866987-da31-47ee-964e-a499b9ca5242">
 
 - Ik heb gekozen voor een simpele lay-out die bestaat uit; een navigatiebar, hero-section, een section voor de muziekplayer, en een nieuwsartikelen section. 
 
+`Hi-fi schetsen`
+Nadat ik de lo-fi schetsen heb gemaakt, ging ik de details meer uitwerken in hi-fi schetsen. Dit helpt mij om een beeld te krijgen van hoe het uiteindelijke eindproduct eruit zal zien. 
+
+_Om mijn gedachten en processen verder te verkennen_, heb ik hiervan een breakdownschets gemaakt. Ik heb elk onderdeel geanalyseerd en elementen toegevoegd om een beeld te krijgen van hoe ik het ga `bouwen`. 
 
 
 
