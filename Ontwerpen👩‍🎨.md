@@ -1,7 +1,20 @@
-# Ontwerpfase
+# Ontwerpfase BNR BUSINESS BEATS
 
+_In mijn ontwerpfase richt ik mij op het creëeren van een gebruikerservaring die niet alleen visueel aantrekkelijk is, maar ook functioneel en toegankelijk voor alle gebruikers. Hierbij wil ik dus rekening houden met de implementatie van de huisstijl, progressive enhancement en toegankelijkheid._
 
 _zie living styleguide_
+
+***
+## Ontwerpmethode
+
+### Hi-fi & lo-fi schetsen
+> In mijn ontwerpproces maak ik gebruik van zowel hi-fi als lo-fi schetsen.
+
+Ik ben allereerst begonnen met lo-fi schetsen te maken. Dit heb ik gedaan om snel ideeën te genereren en verschillende lay-out opties te verkennen om een beeld te krijgen van de basisstructuur van de pagina.
+
+Ik heb gekozen voor een simpele lay-out die bestaat uit; een navigatiebar, hero-section, een section voor de muziekplayer, en een nieuwsartikelen section.
+
+
 
 
 <img width="400" alt="Schermafbeelding 2024-06-21 om 15 27 39" src="https://github.com/Naddybs/proof-of-concept/assets/144009698/94eb2bdb-e38d-4755-8e27-4b0f2c72a492">
