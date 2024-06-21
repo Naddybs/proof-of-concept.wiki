@@ -5,6 +5,20 @@ _In mijn ontwerpfase richt ik mij op het creëeren van een gebruikerservaring di
 _zie living styleguide_
 
 ***
+
+### Ontwerpprincipes:
+`Huisstijl`
+
+Bij het ontwerpen houd ik rekening met de huisstijl van BNR. Ik gebruik dus consistente kleuren en andere stijlelementen die overeenkomen met de visuele identiteit van BNR.
+
+`Progressive enhancement`
+
+Tijdens het ontwerpen houd ik rekening met dat de core functionality (muziek player) voor alle gebruikers beschikbaar is ongeacht hun browser of apparaat. Dus een standaard audio format die beschikbaar is met HTML en dan progressively enhancen met css en javascript.
+
+`Toegankelijkheid`
+
+Toegankelijkheid staat centraal in mijn ontwerpproces. De kleuren die ik gebruik moeten voldoende contrast hebben tussen tekst en achtergrond. 
+
 ## Ontwerpmethode
 
 ### Hi-fi & lo-fi schetsen
