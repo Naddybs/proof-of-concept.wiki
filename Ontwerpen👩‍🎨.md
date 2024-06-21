@@ -8,6 +8,6 @@ _zie living styleguide_
 
 <img width="400" alt="Schermafbeelding 2024-06-21 om 15 27 13" src="https://github.com/Naddybs/proof-of-concept/assets/144009698/dbe71e8f-f539-443d-afac-6e870f2ee694">
 
-<img width="500" alt="Schermafbeelding 2024-06-21 om 15 58 26" src="https://github.com/Naddybs/proof-of-concept/assets/144009698/3f3a460a-54c0-45f3-9286-f8ba925671ae">
+<img width="700" alt="Schermafbeelding 2024-06-21 om 15 58 26" src="https://github.com/Naddybs/proof-of-concept/assets/144009698/3f3a460a-54c0-45f3-9286-f8ba925671ae">
 
-<img width="500" alt="Schermafbeelding 2024-06-21 om 15 58 43" src="https://github.com/Naddybs/proof-of-concept/assets/144009698/fe794338-7a6a-4a31-8ada-792e5a582e83">
+<img width="700" alt="Schermafbeelding 2024-06-21 om 15 58 43" src="https://github.com/Naddybs/proof-of-concept/assets/144009698/fe794338-7a6a-4a31-8ada-792e5a582e83">
