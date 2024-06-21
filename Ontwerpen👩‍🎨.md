@@ -21,7 +21,10 @@ Ik ben allereerst begonnen met lo-fi schetsen te maken. Dit heb ik gedaan om sne
 `Hi-fi schetsen`
 Nadat ik de lo-fi schetsen heb gemaakt, ging ik de details meer uitwerken in hi-fi schetsen. Dit helpt mij om een beeld te krijgen van hoe het uiteindelijke eindproduct eruit zal zien. 
 
-_Om mijn gedachten en processen verder te verkennen_, heb ik hiervan een breakdownschets gemaakt. Ik heb elk onderdeel geanalyseerd en elementen toegevoegd om een beeld te krijgen van hoe ik het ga `bouwen`. 
+<img width="700" alt="Schermafbeelding 2024-06-21 om 15 58 43" src="https://github.com/Naddybs/proof-of-concept/assets/144009698/fe794338-7a6a-4a31-8ada-792e5a582e83">
+
+- _Om mijn gedachten en processen verder te verkennen_, heb ik hiervan een breakdownschets gemaakt. Ik heb elk onderdeel geanalyseerd en elementen toegevoegd om een beeld te krijgen van hoe ik het ga `bouwen`. 
+
 
 
 
@@ -32,7 +35,6 @@ _Om mijn gedachten en processen verder te verkennen_, heb ik hiervan een breakdo
 
 <img width="700" alt="Schermafbeelding 2024-06-21 om 15 58 26" src="https://github.com/Naddybs/proof-of-concept/assets/144009698/3f3a460a-54c0-45f3-9286-f8ba925671ae">
 
-<img width="700" alt="Schermafbeelding 2024-06-21 om 15 58 43" src="https://github.com/Naddybs/proof-of-concept/assets/144009698/fe794338-7a6a-4a31-8ada-792e5a582e83">
 
 
 
