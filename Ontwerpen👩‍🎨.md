@@ -24,7 +24,7 @@ Toegankelijkheid staat centraal in mijn ontwerpproces. De kleuren die ik gebruik
 
 ## Ontwerpmethode
 
-### Hi-fi & lo-fi schetsen
+### Hi-fi & lo-fi schetsen + breakdown
 > In mijn ontwerpproces maak ik gebruik van zowel hi-fi als lo-fi schetsen.
 
 `Lo-fi schetsen`
@@ -56,9 +56,7 @@ Om een beter beeld te krijgen van hoe ik de huisstijl wil implementeren en mijn 
 
 <img width="400" alt="Schermafbeelding 2024-06-21 om 15 27 13" src="https://github.com/Naddybs/proof-of-concept/assets/144009698/dbe71e8f-f539-443d-afac-6e870f2ee694">
 
-
-
-
+### Wireflow interactie
 
 
 <img width="700" alt="Schermafbeelding 2024-06-21 om 17 15 37" src="https://github.com/Naddybs/proof-of-concept/assets/144009698/9acd8f9c-01f3-49a6-a916-b661600b08ce">
