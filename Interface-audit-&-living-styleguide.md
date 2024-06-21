@@ -25,6 +25,7 @@ Het logo van BNR is het meest zichtbare en herkenbare element van de merkidentit
 De primaire kleuren van BNR zijn BNR geel, zwart en warm grijs. BNR geel is de 'signaalkleur' en is de key voor de merkherkenning. Deze kleur moet dus consistent worden toegepast in alle communicatie uitingen.
 
 `Ondersteunende kleuren`
+
 <img width="600" alt="Schermafbeelding 2024-06-21 om 15 23 23" src="https://github.com/Naddybs/proof-of-concept/assets/144009698/d9c8fb63-8de6-4739-9c3c-01443be94a26">
 
 De primaire kleuren worden ondersteund door een palet van tonen en tinten die gebruikt worden als accenten in merkcommunicatie, campagne uitingen en podcast artwork. Bij het toepassen van dit palet moet altijd tenminste één primaire merkleur worden gebruikt en slechts één ondersteunende kleur per ontwerp.
