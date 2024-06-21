@@ -32,13 +32,14 @@ De primaire kleuren worden ondersteund door een palet van tonen en tinten die ge
 
 ### Typografie
 `Primaire typografie`
+
 <img width="600" alt="Schermafbeelding 2024-06-21 om 15 20 56" src="https://github.com/Naddybs/proof-of-concept/assets/144009698/18e7af05-273a-4a03-9eb4-2c5b21a10647">
 
 De merklettertype voor de meeste print- en grafische dragers id FS Lucas. Dit wordt gebruikt in drie font weights plus cursive.
 
-`Dynami
+`Dynamische digitale tekst`
+
 <img width="600" alt="Schermafbeelding 2024-06-21 om 15 23 08" src="https://github.com/Naddybs/proof-of-concept/assets/144009698/424c3a53-fbb5-4112-9315-a697888e0577">
-sche digitale tekst`
 
 Voor brand carriers die dynamische tekst vereisen ( zoals websites, apps en display ads) wordt FS Lucas niet gebruikt. In plaats daarvan worden andere lettertypes gebruikt (Jakarta Sans), die geschikt zijn voor online en offline gebruik, leesbaarheid en toegankelijkheid.
 
