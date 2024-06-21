@@ -19,6 +19,7 @@ Ik ben allereerst begonnen met lo-fi schetsen te maken. Dit heb ik gedaan om sne
 - Ik heb gekozen voor een simpele lay-out die bestaat uit; een navigatiebar, hero-section, een section voor de muziekplayer, en een nieuwsartikelen section. 
 
 `Hi-fi schetsen`
+
 Nadat ik de lo-fi schetsen heb gemaakt, ging ik de details meer uitwerken in hi-fi schetsen. Dit helpt mij om een beeld te krijgen van hoe het uiteindelijke eindproduct eruit zal zien. 
 
 <img width="700" alt="Schermafbeelding 2024-06-21 om 15 58 43" src="https://github.com/Naddybs/proof-of-concept/assets/144009698/fe794338-7a6a-4a31-8ada-792e5a582e83">
