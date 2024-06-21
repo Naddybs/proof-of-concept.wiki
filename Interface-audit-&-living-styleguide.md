@@ -1,7 +1,8 @@
 # `Interface audit & living styleguide ` ❥ 03-06-2024
 
 _Het doel van deze interface audit is om de consistentie van de visuele en functionele elementen van de BNR business beats landingspagina in stand te houden. Door een grondige analyse van de huidige interface elementen te maken, kan ik ervoor zorgen dat mijn resultaten voldoen aan de merkidentiteit van BNR, om bij te dragen aan een optimale gebruikservaring. Dit omvat verschillende merkcomponenten zoals logo's, kleuren, typografie en iconen._
-<img width="800" alt="Schermafbeelding 2024-06-21 om 15 21 53" src="https://github.com/Naddybs/proof-of-concept/assets/144009698/c623a54a-fdf4-4326-8687-3ff96061f454">
+
+<img width="700" alt="Schermafbeelding 2024-06-21 om 15 21 53" src="https://github.com/Naddybs/proof-of-concept/assets/144009698/c623a54a-fdf4-4326-8687-3ff96061f454">
 
 
 ***
