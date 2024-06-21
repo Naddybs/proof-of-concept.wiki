@@ -10,9 +10,10 @@ _zie living styleguide_
 ### Hi-fi & lo-fi schetsen
 > In mijn ontwerpproces maak ik gebruik van zowel hi-fi als lo-fi schetsen.
 
-Ik ben allereerst begonnen met lo-fi schetsen te maken. Dit heb ik gedaan om snel ideeën te genereren en verschillende lay-out opties te verkennen om een beeld te krijgen van de basisstructuur van de pagina.
+Ik ben allereerst begonnen met lo-fi schetsen te maken. Dit heb ik gedaan om snel ideeën te genereren en verschillende lay-out opties te verkennen om een beeld te krijgen van de basisstructuur van de pagina. Dit heb ik gedaan aan de hand van verschillende schermformaten.
 
-Ik heb gekozen voor een simpele lay-out die bestaat uit; een navigatiebar, hero-section, een section voor de muziekplayer, en een nieuwsartikelen section.
+Ik heb gekozen voor een simpele lay-out die bestaat uit; een navigatiebar, hero-section, een section voor de muziekplayer, en een nieuwsartikelen section. 
+
 
 
 
