@@ -57,6 +57,12 @@ Om een beter beeld te krijgen van hoe ik de huisstijl wil implementeren en mijn 
 <img width="400" alt="Schermafbeelding 2024-06-21 om 15 27 13" src="https://github.com/Naddybs/proof-of-concept/assets/144009698/dbe71e8f-f539-443d-afac-6e870f2ee694">
 
 ### Wireflow interactie
-
+Direct onder de hero section plaats ik de musicplayer. Dit is een interactieve section waar gebruikers muziek kunnen afspelen en pauzeren. De plaatsing zorgt ervoor dat de musicplayer snel toegankelijk is zonder te veel scrollen.
 
 <img width="700" alt="Schermafbeelding 2024-06-21 om 17 15 37" src="https://github.com/Naddybs/proof-of-concept/assets/144009698/9acd8f9c-01f3-49a6-a916-b661600b08ce">
+
+1. zero state, je ziet de hero section en de muziek player section. Als javascript en css is uitgeschakeld, wil ik dat de standaard audio element wordt weergegeven. Anders wil ik dat je een aangepaste play button ziet.
+
+2. Click-event/ active state, zodra de gebruiker klikt op de play button zie je een pause icoon. Dit ga ik doen met JavaScript.
+
+3. Sticky header, zodra de gebruiker verder scrolt naar de nieuwsartikelen, blijft de muziek player section geplakt aan de bovenkant. Ik kies hiervoor zodat de basisfunctionaliteit altijd toegankelijk is voor de gebruiker.
