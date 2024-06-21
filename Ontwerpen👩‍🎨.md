@@ -45,18 +45,18 @@ Nadat ik de lo-fi schetsen heb gemaakt, ging ik de details meer uitwerken in hi-
 
 `Uml diagram en breakdown server.js`
 
-<img width="400" alt="Schermafbeelding 2024-06-21 om 15 27 39" src="https://github.com/Naddybs/proof-of-concept/assets/144009698/94eb2bdb-e38d-4755-8e27-4b0f2c72a492">
+<img width="700" alt="Schermafbeelding 2024-06-21 om 15 58 26" src="https://github.com/Naddybs/proof-of-concept/assets/144009698/3f3a460a-54c0-45f3-9286-f8ba925671ae">
 
 
 ### Implementeren van de huisstijl
 Om een beter beeld te krijgen van hoe ik de huisstijl wil implementeren en mijn eigen design wil vormen heb ik ook online designs gemaakt.
 
 
-
+<img width="400" alt="Schermafbeelding 2024-06-21 om 15 27 39" src="https://github.com/Naddybs/proof-of-concept/assets/144009698/94eb2bdb-e38d-4755-8e27-4b0f2c72a492">
 
 <img width="400" alt="Schermafbeelding 2024-06-21 om 15 27 13" src="https://github.com/Naddybs/proof-of-concept/assets/144009698/dbe71e8f-f539-443d-afac-6e870f2ee694">
 
-<img width="700" alt="Schermafbeelding 2024-06-21 om 15 58 26" src="https://github.com/Naddybs/proof-of-concept/assets/144009698/3f3a460a-54c0-45f3-9286-f8ba925671ae">
+
 
 
 
