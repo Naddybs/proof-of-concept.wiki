@@ -44,7 +44,8 @@ Nadat ik de lo-fi schetsen heb gemaakt, ging ik de details meer uitwerken in hi-
 - _Om mijn gedachten en processen verder te verkennen_, heb ik hiervan een breakdownschets gemaakt. Ik heb elk onderdeel geanalyseerd en elementen toegevoegd om een beeld te krijgen van hoe ik het ga `bouwen`. 
 
 
-
+### Implementeren van de huisstijl
+Om een beter beeld te krijgen van hoe ik de huisstijl wil implementeren en mijn eigen design wil vormen heb ik ook online designs gemaakt.
 
 
 <img width="400" alt="Schermafbeelding 2024-06-21 om 15 27 39" src="https://github.com/Naddybs/proof-of-concept/assets/144009698/94eb2bdb-e38d-4755-8e27-4b0f2c72a492">
