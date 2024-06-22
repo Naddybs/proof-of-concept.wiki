@@ -28,6 +28,9 @@
 > Testen
 - Code design review met teamgenoten en medestudenten
 
+### 09-06-2024
+- Reflectie documenteren
+
 ### 13-06-2024
 > Testen
 - Usertesting
@@ -56,7 +59,8 @@
 
 ### 19-06-2024
 > Analyseren
-sprint review
+- sprint review
+- Reflecteren op sprint review
 
 
 
