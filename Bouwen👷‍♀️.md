@@ -288,5 +288,30 @@ const pauseIcon = `
 Hier worden twee svg iconen gedefinieerd als `strings`: één voor de play knop (playIcon) en één voor de pause knop (pauseIcon).
 - Een string is een stuk tekst, die gebruik je om tekstuele informatie op te slaan en te manipuleren.
 
+`EventListener voor play/pause button`
+```JavaScript 
+
+playPauseButton.addEventListener("click", () => {
+    if (isPlaying) {
+        audio.pause();
+        playPauseButton.innerHTML = playIcon;
+    } else {
+        audio.play();
+        playPauseButton.innerHTML = pauseIcon;
+    }
+    isPlaying = !isPlaying;
+});
+```
+Wanneer op de playPausebutton wordt geklikt, controleert de functie of de audio afspeelt. Als de audio speelt, pauzeert het de audio en verandert het icoon naar playIcon. Als de audio niet speelt, start het de audio en verandert het icoon naar pauseIcon. Vervolgens wordt de waarde van de isPLaying omgekeerd.
+
+-` if` (isPlaying) { ... } `else` { ... }: Een `if-else statement` die controleert of de audio momenteel speelt.
+
+- `audio.pause()`: Pauzeert de audio.
+
+- `audio.play()`: Speelt de audio af.
+
+- `playPauseButton.innerHTML`: Zet de HTML inhoud van de knop naar het icoon (play of pause).
+
+- `isPlaying = !isPlaying`: Togglet de waarde van isPlaying naar het tegenovergestelde.
 
 ## Progressive enhancement 
