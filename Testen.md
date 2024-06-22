@@ -63,12 +63,23 @@ Nieuwsartikelen minder dominant gemaakt om de focus te verschuiven naar het hoof
 
 ***
 
+## Performance
+
+<img width="1435" alt="Schermafbeelding 2024-06-22 om 06 50 57" src="https://github.com/Naddybs/proof-of-concept/assets/144009698/161ef790-9b4c-4e08-83c7-9dfa371d0023">
+
+
 ## Toegankelijkheid
+<img width="1439" alt="Schermafbeelding 2024-06-22 om 06 51 28" src="https://github.com/Naddybs/proof-of-concept/assets/144009698/36083d5c-c58d-407e-b727-87003ebad4a7">
+
+<img width="1440" alt="Schermafbeelding 2024-06-13 om 14 26 16" src="https://github.com/Naddybs/proof-of-concept/assets/144009698/c6387d76-7732-4f1c-bc03-e666dcb3e1ae">
+
+<img width="352" alt="Schermafbeelding 2024-06-13 om 14 29 57" src="https://github.com/Naddybs/proof-of-concept/assets/144009698/c29411ea-9ab4-42ab-90bd-e6e4eec12532">
 
 
+***
 
-
-
+## HTML validator
+<img width="1440" alt="Schermafbeelding 2024-06-13 om 22 59 49" src="https://github.com/Naddybs/proof-of-concept/assets/144009698/2784f8f1-6348-4c2b-bf57-936f4d984b53">
 
 
 
