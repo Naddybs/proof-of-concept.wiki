@@ -30,4 +30,31 @@ Dit stelt de server in om gemakkelijker te werken met request data, zoals gegeve
 
 ***
 
+### `Serverside rendering`
+Serverside rendering houdt in dat HTML pagina's worden gegenereerd door de server en vervolgens naar de client worden verzonden. Hierdoor zijn er snellere laadtijden en betere SEO prestaties omdat zoekmachines de volledige HTML inhoud kunnen indexeren.
+
+Toepassing in code:
+
+```Server.js
+import express from 'express';
+const app = express();
+const port = 3000;
+
+// Configuratie van de view engine en statische bestanden
+app.set('view engine', 'ejs');
+app.set('views', 'views');
+app.use(express.static('public'));
+
+// Data ophalen en renderen van de pagina
+app.get('/', async (req, res) => {
+    const mp3 = 'http://playerservices.streamtheworld.com/api/livestream-redirect/BNR_BUSINESS_BEATS.mp3';
+    const articles = await fetchJson('https://api.mobile.bnr.nl/v1/articles');
+    res.render('index', { mp3, articles });
+});
+
+// Server starten
+app.listen(port, () => {
+    console.log(`Server gestart op http://localhost:${port}`);
+});
+```
 ## Progressive enhancement 
