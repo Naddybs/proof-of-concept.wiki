@@ -11,13 +11,19 @@ Bewijslast:
 
 In de analysefase heb ik gebruik gemaakt van verschillende methoden en technieken om te analyseren wat er moest gebeuren. Ik heb de briefing en debriefing toegepast om duidelijkheid te krijgen over de projectdoelen en verwachtingen. Daarnaast heb ik een interface inventory gemaakt en hiervoor de BNR brandguide gebruikt om ervoor te zorgen dat mijn oplossing voldoet aan de huisstijl.
 
- Je toont aan dat je in de ontwerpfase verschillende methoden en technieken hebt ingezet die ervoor zorgen dat je precies weet wat je moet bouwen
-Bewijslast:
-[Ontwerp fase](https://github.com/KaanKalmi/S12-proof-of-concept/wiki/Ontwerp)
-Uitleg:
-Je ziet een aantal schetsen waarbij ik de lay-out, animaties, transities en componenten heb geschetst tijdens het brainstormen. Hiermee geef ik dus aan dat ik Lo-Fi schetsen heb gebruikt en ook nog is verschillende technieken van de bouw fase heb kunnen schetsen.
+***
 
- Je toont aan dat je in de bouwfase verschillende methoden en technieken hebt ingezet om het ontwerp te realiseren
+### `Je toont aan dat je in de ontwerpfase verschillende methoden en technieken hebt ingezet die ervoor zorgen dat je precies weet wat je moet bouwen`
+
+Bewijslast:
+
+link
+
+`Uitleg:`
+
+In de ontwerpfase heb ik verschillende methoden en technieken ingezet om precies te weten wat er gebouwd moest worden. Tijdens het genereren van ideeën heb ik lo-fi, hi-fi, wireflow, breakdwn schetsen en prototypes gemaakt. Deze schetsen hielpen om een visueel beeld te krijgen van het eindproduct en dienden als basis voor het bouwen ervan. 
+
+### J`e toont aan dat je in de bouwfase verschillende methoden en technieken hebt ingezet om het ontwerp te realiseren`
 Bewijslast:
 [Bouw fase](https://github.com/KaanKalmi/S12-proof-of-concept/wiki/Bouwen)
 Uitleg:
