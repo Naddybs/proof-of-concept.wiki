@@ -117,4 +117,27 @@ Toepassing in code:
 <%- include('partials/head') %>
 <body>
 ```
+
+***
+
+### `Dynamisch data weergeven`
+In de index.ejs template wordt de dynamische data zoals de mp3 en artikelen weergegeven.
+```html
+<article class="articles">
+    <h1>Laatste Artikelen</h1>
+        <ul>
+        <% articles.forEach(function(article, index) { %>
+            <li class="article-card">
+                 <img src="<%= article.photo.URL %>" alt="<%= article.title %>">
+                 <h2><a href="<%= article.url %>"><%= article.title %></a></h2>
+                     <div class="article-meta">
+                        <p class="author"><%= article.author %></p>
+                        <p class="date"><%= article.publishedAt %></p>
+                     </div>
+            </li>   
+      <% }); %>
+       </ul>
+</article>
+```
+
 ## Progressive enhancement 
