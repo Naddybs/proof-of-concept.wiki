@@ -314,4 +314,44 @@ Wanneer op de playPausebutton wordt geklikt, controleert de functie of de audio 
 
 - `isPlaying = !isPlaying`: Togglet de waarde van isPlaying naar het tegenovergestelde.
 
+`EeventListener voor volume control`
+
+```JavaScript
+volumeControl.addEventListener("input", () => {
+    audio.volume = volumeControl.value / 100;
+});
+```
+Wanneer de waarde van de volumeControl slider verandert, wordt de volume van het audio element aangepast aan de hand van de nieuwe waarde.
+
+`EventListener voor volume knop`
+
+```JavaScript 
+volumeButton.addEventListener('click', () => {
+    volumeControl.style.display = volumeControl.style.display === 'block' ? 'none' : 'block';
+});
+
+```
+Wanneer op de volumeButton wordt` geklikt`, wordt de `zichtbaarheid `van de `volumeControl slider` afgewisseld tussen `zichtbaar (block) `en `verborgen (none)`.
+- `style.display, de display stijl van een element die bepaalt of het element wordt weergegeven of verborgen.
+- `=== 'block' ? 'none' : 'block'`, dit is een ternary operator die controleert of de huidige display stijl block is en deze omzet naar none of andersom
+
+_wat is een ternary operator?_
+
+een ternary operator is een korte manier om een if else statement te schrijven. Het is een handige manier om één regel code te schrijven die een waarde aan een variabele toekent op basis van een voorwaarde.
+
+dit is de basisstructuur van een ternary operator:
+
+```JavaScript 
+voorwaarde ? waardeAlsWaar : waardeAlsOnwaar;
+```
+- voorwaarde: de conditie die je wil controleren
+- waardeAlsWaar: de waarde die wordt toegewezen als de voorwaarde waar (true) is.
+- waardeAlsOnwaar: de waarde die wordt toegewezen als de voorwaarde onwaar (false) is.
+
+
+***
+
+
+
+
 ## Progressive enhancement 
