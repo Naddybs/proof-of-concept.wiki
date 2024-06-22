@@ -27,3 +27,10 @@
 ### 07-06-2024
 > Testen
 - Code design review met teamgenoten en medestudenten
+
+### 08-06-2024
+
+
+### 14-06-2024
+- pleasurable laag integreren
+
