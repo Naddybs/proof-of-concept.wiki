@@ -28,9 +28,36 @@
 > Testen
 - Code design review met teamgenoten en medestudenten
 
-### 08-06-2024
-
+### 13-06-2024
+> Testen
+- Usertesting
+- code review
+- we love web
 
 ### 14-06-2024
+> Bouwen
 - pleasurable laag integreren
+
+### 15-06-2024
+> Ontwerpen
+- Nieuwe ideeën genereren voor audio section & artikelen
+
+### 16-06-2024
+> Bouwen
+- Werken an 2e en 3e laag, pleasurable ui & clientside scripting
+
+### 17-06-2024
+> Testen
+- Performance & toegankelijkheidstest
+
+### 18-06-2024
+> Bouwen
+- Werken aan volumeregelaar en code refactoren
+
+### 19-06-2024
+> Analyseren
+sprint review
+
+
+
 
