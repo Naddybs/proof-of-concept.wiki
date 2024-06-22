@@ -77,8 +77,8 @@ app.get('/', (req, res) => {
 ### `Partials`
 Partials zijn herbruikbare stukjes template code die in meerdere templates kunnen worden ingevoegd.
 
-De head sectie wordt gedefinieerd in een partial (partials/head.ejs).
-Deze partial wordt ingevoegd in de hoofdtemplate (index.ejs) met <%- include('partials/head') %>.
+- De head sectie wordt gedefinieerd in een partial `(partials/head.ejs)`.
+Deze partial wordt ingevoegd in de hoofdtemplate (index.ejs) met `<%- include('partials/head') %>`.
 
 Toepassing in code:
 
