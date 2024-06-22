@@ -1,6 +1,6 @@
 # `Definition of Done:`
 
-<ul><li>- [x] </li></ul>`Je toont aan dat je in de analysefase verschillende methoden en technieken hebt ingezet om te inventariseren wat er moet gebeuren`
+<ul><li>- [x] </li>`Je toont aan dat je in de analysefase verschillende methoden en technieken hebt ingezet om te inventariseren wat er moet gebeuren`</ul>
 
 Bewijslast:
 [Analyse fase](https://github.com/KaanKalmi/S12-proof-of-concept/wiki/Analyse)
