@@ -17,17 +17,25 @@ In de analysefase heb ik gebruik gemaakt van verschillende methoden en technieke
 
 Bewijslast:
 
-link
+[Ontwerpen👩‍🎨](https://github.com/Naddybs/proof-of-concept/wiki/Ontwerpen%F0%9F%91%A9%E2%80%8D%F0%9F%8E%A8)
 
 `Uitleg:`
 
 In de ontwerpfase heb ik verschillende methoden en technieken ingezet om precies te weten wat er gebouwd moest worden. Tijdens het genereren van ideeën heb ik lo-fi, hi-fi, wireflow, breakdwn schetsen en prototypes gemaakt. Deze schetsen hielpen om een visueel beeld te krijgen van het eindproduct en dienden als basis voor het bouwen ervan. 
 
-### J`e toont aan dat je in de bouwfase verschillende methoden en technieken hebt ingezet om het ontwerp te realiseren`
+***
+
+### `Je toont aan dat je in de bouwfase verschillende methoden en technieken hebt ingezet om het ontwerp te realiseren`
+
 Bewijslast:
-[Bouw fase](https://github.com/KaanKalmi/S12-proof-of-concept/wiki/Bouwen)
-Uitleg:
-Je ziet een aantal prototypes en complexe code van sprint 12, hiermee laat ik dus verschillende methodes en technieken zien die ik heb gebruikt tijdens het bouwen van mijn ontwerp. Met de prototypes kan je zien hoe ik mijn ontwerp heb gerealiseerd.
+
+Link
+
+`Uitleg:`
+
+In de bouwfase heb ik verschillende methoden en technieken ingezet om het ontwerp te realiseren. Ik heb principes en conventies opgesteld en toegepast en gedocumenteerd, hieruit kan je zien dat ik gebruik heb gemaakt van verschillende bouwtechnieken en methoden om mijn ontwerp tot een werkend product te maken.
+
+***
 
  Je toont aan dat je in de integratiefase verschillende methoden en technieken hebt ingezet om je website live te zetten
 Bewijslast:
