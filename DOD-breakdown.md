@@ -3,9 +3,12 @@
 ### `Je toont aan dat je in de analysefase verschillende methoden en technieken hebt ingezet om te inventariseren wat er moet gebeuren`
 
 Bewijslast:
-link
+
+[Analyseren 🔍](https://github.com/Naddybs/proof-of-concept/wiki/Analyseren-%F0%9F%94%8D)]
+
 
 `Uitleg:`
+
 In de analysefase heb ik gebruik gemaakt van verschillende methoden en technieken om te analyseren wat er moest gebeuren. Ik heb de briefing en debriefing toegepast om duidelijkheid te krijgen over de projectdoelen en verwachtingen. Daarnaast heb ik een interface inventory gemaakt en hiervoor de BNR brandguide gebruikt om ervoor te zorgen dat mijn oplossing voldoet aan de huisstijl.
 
  Je toont aan dat je in de ontwerpfase verschillende methoden en technieken hebt ingezet die ervoor zorgen dat je precies weet wat je moet bouwen
