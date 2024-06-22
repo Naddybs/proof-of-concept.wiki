@@ -142,4 +142,35 @@ In de index.ejs template wordt de dynamische data zoals de mp3 en artikelen weer
 </article>
 ```
 
+***
+
+### `Css voor styling`
+
+`Custom properties en responsiveness`
+
+Voor de styling van heb ik gebruik gemaakt van CSS. Custom properties maken het eenvoudig om kleuren en lettertypen consistent toe te passen, en media queries zorgen ervoor dat de layout responsief is.
+
+```css
+@font-face {
+    src: url(/BNR-Typography/PJS/PlusJakartaSans-Italic-VariableFont_wght.ttf) format('truetype');
+    font-family: 'PJS';
+}
+
+:root {
+    --primary-clr: #FFD200;
+    --font: 'PJS', helvetica, arial, serif;
+}
+
+body {
+    font-family: var(--font);
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: #f9f9f9;
+}
+
+/* Andere CSS regels voor navigatie, hero section, music player, en articles section */
+```
+
+
 ## Progressive enhancement 
