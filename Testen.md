@@ -14,7 +14,8 @@ Het hoofddoel van deze gebruikerstest is om de gebruiker te laten interacteren m
 
 `Scenario:`
 
-Je bent een frequente luisteraar van BNR en je houdt ervan om op de hoogte te blijven van het laatste nieuws. Je houdt er alleen niet van om constant naar het nieuws te luisteren en houdt ook van het luisteren naar muziek. 
+Je wilt gemakkelijk kunnen schakelen tussen het beluisteren van muziek en het lezen van nieuwsberichten zonder dat je daarvoor van website hoeft te veranderen.
+
 
 `Feedback vragen:`
 
