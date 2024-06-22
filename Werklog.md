@@ -10,15 +10,20 @@
 
 ***
 
-04-06-2024
+### 04-06-2024
+> Analyseren 
+> Ontwerpen
 - Interface audit afgemaakt
 - Begonnen prototype designen, huisstijl visualiseren en implementeren
 
 ### 05-06-2024
+> Ontwerpen
 - hi-fi & lo-fi schetsen + breakdown met data
 
 ### 06-06-2024
+> Bouwen
 - Server opgezet, benodigde dingen geinstalleerd, mappen gestructureerd  + succesvol gestart
 
 ### 07-06-2024
+> Testen
 - Code design review met teamgenoten en medestudenten
