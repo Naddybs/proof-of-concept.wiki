@@ -123,6 +123,8 @@ Toepassing in code:
 ### `Dynamisch data weergeven`
 In de index.ejs template wordt de dynamische data zoals de mp3 en artikelen weergegeven.
 ```html
+ <audio id="audio" src="http://playerservices.streamtheworld.com/api/livestream-redirect/BNR_BUSINESS_BEATS.mp3?<%= Date.now() %>" controls preload="none"></audio>
+
 <article class="articles">
     <h1>Laatste Artikelen</h1>
         <ul>
