@@ -41,7 +41,7 @@ In de bouwfase heb ik verschillende methoden en technieken ingezet om het ontwer
 
 Bewijslast:
 
-Link
+[Integreren ✅](https://github.com/Naddybs/proof-of-concept/wiki/Integreren-%E2%9C%85)
 
 `Uitleg:`
 
