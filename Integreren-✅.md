@@ -48,3 +48,4 @@ Tot slot heb ik mijn website live gezet via Render. Render is een cloud platform
 
 [Guide to deploy ur site on render](https://mui.com/toolpad/studio/how-to-guides/render-deploy/)
 
+[Live link website BNR](https://proof-of-concept-0ln5.onrender.com/)
