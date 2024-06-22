@@ -41,9 +41,6 @@ Toepassing in code:
 import express from 'express';
 const app = express();
 const port = 3000;
-
-
-// Hier importeer je de fetchJson functie die je hebt gemaakt in de fetchJson.js file.
 import fetchJson from './helpers/fetch-json.js';
 
 // Hiermee zet je de view engine van de express applicatie op ejs en zorg je ervoor dat de views in de map views worden opgeslagen.
