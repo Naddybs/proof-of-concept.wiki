@@ -61,6 +61,12 @@ Aanpassingen gemaakt om de muzieksectie meer nadruk te geven op de homepage.
 Nieuwsartikelen minder dominant gemaakt om de focus te verschuiven naar het hoofddoel van de website, live radio luisteren.
 
 
+***
+
+## Toegankelijkheid
+
+
+
 
 
 
