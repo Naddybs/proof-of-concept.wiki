@@ -71,4 +71,47 @@ app.get('/', (req, res) => {
         console.log(`Application started on http://localhost:${app.get('port')}`);
     });
 ```
+
+***
+
+### `Partials`
+Partials zijn herbruikbare stukjes template code die in meerdere templates kunnen worden ingevoegd.
+
+Toepassing in code:
+
+`partials/head.ejs`
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="/styles/styles.css">
+    <script src="/scripts/interaction.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/audiomotion-analyzer@latest/dist/audiomotion-analyzer.min.js"></script>
+    <script src="https://kit.fontawesome.com/7797793209.js"></script>
+</head>
+<body>
+    
+    <body>
+        <header>
+                <nav>
+                    <img src="../assets/BNR-Logo-Business-Beats-WHITE.png" alt="BNR Logo" id="logo">
+                    <ul>
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#">Nieuws</a></li>
+                        <li><a href="#">Programma's</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+                </nav>
+        </header>
+ ```
+`index.ejs`
+
+```html
+<html lang="en">
+<%- include('partials/head') %>
+<body>
+```
 ## Progressive enhancement 
