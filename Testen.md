@@ -25,5 +25,45 @@ Je wilt gemakkelijk kunnen schakelen tussen het beluisteren van muziek en het le
 - Begrijp je waar elk deel van de website over gaat en vind je de inhoud logisch en consistent?
 - Heb je het gevoel dat je de muziek en het nieuws gemakkelijk kunt combineren zonder te hoeven overschakelen naar een andere zender?
 
-
 ***
+
+### Testproces- user 1: Sammy
+
+- `Scenario & interactie:` Ik heb Sammy het scenario voorgelegd. Vervolgens heb ik haar vrij laten navigeren op de website om zelf te ontdekken waar de live radio en nieuwsartikelen te vinden waren.
+
+
+`Gerichte vragen stellen:`
+- _Wat zie je? Wat denk je dat het doel van de website is?_
+
+Ik vroeg de gebruiker om haar eerste indrukken te delen en te beschrijven wat ze op de pagina zag en wat haar gedachten waren over het doel van de website.
+
+- _"Kun je hierop klikken" Waarom denk je dat?_
+
+Ik moedigde haar aan om interactie te hebben met verschillende lende elementen op de pagina en te verwoorden waarom ze dacht dat bepaalde elementen wel of niet klikbaar waren.
+
+- _Wat denk je dat de belangrijkste inhoud van de website is?_
+
+Ik vroeg haar om te bepalen welke delen van de website zij als belangrijkste beschouwde io basis van haar eerste indrukken en navigatie ervaring.
+
+### Feedback en resultaten
+
+Tijdens de usertest merkte de gebruiker op dat de nieuwsartikelen erg aanwezig waren en dat dit haar eerste indruk van het hoofddoel van de website beïnvloedde. Ze dacht dat de website hoofdzakelijk gericht was op het tonen van nieuwsartikelen, omdat deze opvielen en een groot deel van de pagina in beslag namen. Verder vond ze wel dat ik de huisstijl goed had geimplementeerd en het merkidentiteit duidelijk was weergegeven.
+
+### verbeterpunten:
+
+**Duidelijkheid in het hoofddoel:** Op basis van de feedback heb ik geconstateerd dat de prioriteiten en de focus van de website niet volledig duidelijk waren voor de gebruiker. Ze suggereerde om meer nadruk te leggen op de muzieksectie, zodat het hoofddoel, live radio luisteren, prominenter wordt weergegeven.
+
+## Implementatie van feedback
+
+_Na de usertest heb ik de volgende acties ondernomen:_
+
+Aanpassingen gemaakt om de muzieksectie meer nadruk te geven op de homepage.
+Nieuwsartikelen minder dominant gemaakt om de focus te verschuiven naar het hoofddoel van de website, live radio luisteren.
+
+
+
+
+
+
+
+
