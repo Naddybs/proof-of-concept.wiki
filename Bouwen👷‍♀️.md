@@ -351,7 +351,39 @@ voorwaarde ? waardeAlsWaar : waardeAlsOnwaar;
 
 ***
 
-
-
-
 ## Progressive enhancement 
+
+Bij het ontwerpen van mijn website heb ik rekening gehouden met PE. Ik wil ervoor zorgen dat de basisfunctionaliteit van de website (Musicplayer) beschikbaar is voor alle gebruikers, zelfs als ze verouderde browsers gebruiken of JavaScript hebben uitgeschakeld. Mijn website bouw ik in lagen.
+
+- Basisfunctionaliteit: HTML en CSS zorgen ervoor dat de inhoud en bassistijl beschikbaar zijn voor alle gebruikers.
+- Geavanceerde functionaliteit: JavaScript voegt interactiviteit tie coor gebruikerd met modernere browsers.
+
+1. `Basisfunctionalitwit en data`
+- Doel: zorgen dat alle data beschikbaar is en de kernfunctionaliteit werkt.
+
+```html
+ <audio id="audio" src="<%= mp3 %>"></audio>
+```
+```html
+<ul>
+      <% articles.forEach(function(article) { %>
+        <li>
+          <h2><a href="<%= article.url %>"><%= article.title %></a></h2>
+          <p><%= article.description %></p>
+          <img src="<%= article.photo.URL %>" alt="<%= article.title %>" style="width: 200px;">
+        </li>
+      <% }); %>
+    </ul>
+```
+<img width="832" alt="Schermafbeelding 2024-06-22 om 05 00 59" src="https://github.com/Naddybs/proof-of-concept/assets/144009698/4daa0955-fc2b-4211-9844-584831adf2bf">
+
+<img width="828" alt="Schermafbeelding 2024-06-22 om 05 01 39" src="https://github.com/Naddybs/proof-of-concept/assets/144009698/b48e6bcc-4c41-42b4-b422-82ebfc514305">
+
+
+
+2. CSS- visuele verbeteringen
+<img width="1025" alt="Schermafbeelding 2024-06-13 om 23 56 15" src="https://github.com/Naddybs/proof-of-concept/assets/144009698/afa4d768-b786-488f-9194-354e3cf8b7d1">
+
+
+
+2.
