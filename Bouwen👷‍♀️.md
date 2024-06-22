@@ -267,7 +267,7 @@ let isPlaying = false;
 - `let` is een keyword om een variabele te declareren die wel opnieuw kan worden toegewezen.
 - Met de `document.getElementById` methode wordt een element geselecteerd op basis van zijn gegeven id
 
-In dit geval worden referenties naar de HTML elementen met de gegeven id's opgeslagen in de variabelen; audio, playPauseButton, volumeControl en volumeButton. 
-- De variabele isPlaying wordt gebruikt om bij te houden of de audio momenteel speelt (true) of niet (false)
+In dit geval worden referenties naar de HTML elementen met de gegeven `id's` opgeslagen in de `variabelen`; `audio, playPauseButton, volumeControl en volumeButton`. 
+- De variabele `isPlaying` wordt gebruikt om bij te houden of de audio momenteel` speelt (true) of niet (false)`
 
 ## Progressive enhancement 
