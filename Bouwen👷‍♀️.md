@@ -171,7 +171,6 @@ body {
 
 /* Andere CSS regels voor navigatie, hero section, music player, en articles section */
 ```
-`mediaqueries & nesting`
 
 ```css
 @media (min-width: 768px) {
@@ -215,6 +214,30 @@ body {
     #beat-visualizer{
         display: none;
 (...)
+```
+
+***
+
+`DRY CSS & nesting`
+
+```css
+.articles li .article-meta .author,
+.articles li .article-meta .date {
+    margin: 0;
+}
+
+...
+
+.articles li h2 {
+    font-size: 1.6rem;
+    margin: 1rem 0 0.5rem;
+    color: white;
+    & a{
+        text-decoration: none;
+        color: inherit;
+        transition: color 0.3s;
+    }
+}
 ```
 
 ## Progressive enhancement 
