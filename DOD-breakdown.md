@@ -29,7 +29,7 @@ In de ontwerpfase heb ik verschillende methoden en technieken ingezet om precies
 
 Bewijslast:
 
-Link
+[Bouwen👷‍♀️](https://github.com/Naddybs/proof-of-concept/wiki/Bouwen%F0%9F%91%B7%E2%80%8D%E2%99%80%EF%B8%8F)
 
 `Uitleg:`
 
@@ -37,10 +37,14 @@ In de bouwfase heb ik verschillende methoden en technieken ingezet om het ontwer
 
 ***
 
- Je toont aan dat je in de integratiefase verschillende methoden en technieken hebt ingezet om je website live te zetten
+### `Je toont aan dat je in de integratiefase verschillende methoden en technieken hebt ingezet om je website live te zetten`
+
 Bewijslast:
-[Integratie fase](https://github.com/KaanKalmi/S12-proof-of-concept/wiki/Integratie)
+
+Link
+
 `Uitleg:`
+
 Je kan een korte samenvatting lezen over hoe ik mijn site heb live gezet, wat ik heb geïnstalleerd via de terminal, en de API/DB die ik heb gebruikt.
 
  Je toont aan dat je in de testfase verschillende methoden en technieken hebt ingezet om het ontwerp te testen en verbeteren
