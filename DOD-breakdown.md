@@ -37,6 +37,18 @@ In de bouwfase heb ik verschillende methoden en technieken ingezet om het ontwer
 
 ***
 
+### `Je toont aan dat je in de testfase verschillende methoden en technieken hebt ingezet om het ontwerp te testen en verbeteren`
+
+Bewijslast:
+
+[Testen](https://github.com/Naddybs/proof-of-concept/wiki/Testen)
+
+`Uitleg:`
+
+In de testfase heb ik verschillende methoden en technieken gebruikt om het ontwerp te testen en te verbeteren. In de documentatie kan je lezen welke tests zijn uitgevoerd en wat de resultaten waren.
+
+***
+
 ### `Je toont aan dat je in de integratiefase verschillende methoden en technieken hebt ingezet om je website live te zetten`
 
 Bewijslast:
@@ -49,12 +61,5 @@ In de integratiefase heb ik verschillende technieken gebruikt om mijn website li
 
 ***
 
-### `Je toont aan dat je in de testfase verschillende methoden en technieken hebt ingezet om het ontwerp te testen en verbeteren`
-
-Bewijslast:
-
-`Uitleg:`
-
-In de testfase heb ik verschillende methoden en technieken gebruikt om het ontwerp te testen en te verbeteren. In de documentatie kan je lezen welke tests zijn uitgevoerd, wat de resultaten waren en hoe deze hebben bijgedragen aan het eindproduct.
 
 
