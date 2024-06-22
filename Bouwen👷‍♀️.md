@@ -384,6 +384,22 @@ Bij het ontwerpen van mijn website heb ik rekening gehouden met PE. Ik wil ervoo
 2. CSS- visuele verbeteringen
 <img width="1025" alt="Schermafbeelding 2024-06-13 om 23 56 15" src="https://github.com/Naddybs/proof-of-concept/assets/144009698/afa4d768-b786-488f-9194-354e3cf8b7d1">
 
+<img width="1058" alt="Schermafbeelding 2024-06-22 om 05 27 34" src="https://github.com/Naddybs/proof-of-concept/assets/144009698/2a10a93b-eb64-4a36-9ae4-ff20c35f0f50">
+
+<img width="808" alt="Schermafbeelding 2024-06-22 om 05 28 03" src="https://github.com/Naddybs/proof-of-concept/assets/144009698/8400eb8b-de6f-4172-9994-6b6cb9cecbb7">
+
+<img width="409" alt="Schermafbeelding 2024-06-22 om 05 30 18" src="https://github.com/Naddybs/proof-of-concept/assets/144009698/2ad56a62-c6b5-49db-b28c-1ecd5df20188">
+
+<img width="408" alt="Schermafbeelding 2024-06-22 om 05 31 26" src="https://github.com/Naddybs/proof-of-concept/assets/144009698/b3d76784-2118-4d8e-a4d8-335650024090">
+
+<img width="808" alt="Schermafbeelding 2024-06-22 om 05 31 52" src="https://github.com/Naddybs/proof-of-concept/assets/144009698/28ace8d7-40c3-4988-8e4b-4424ec403091">
+
+<img width="1440" alt="Schermafbeelding 2024-06-22 om 05 32 09" src="https://github.com/Naddybs/proof-of-concept/assets/144009698/9f3f7a46-4d86-4b1b-97a5-1ba694512e25">
+
+<img width="1440" alt="Schermafbeelding 2024-06-22 om 05 32 33" src="https://github.com/Naddybs/proof-of-concept/assets/144009698/54de9b1d-5225-40c8-8edb-ee1c766e8f28">
 
 
-2.
+
+3.
+
+<img width="501" alt="Schermafbeelding 2024-06-22 om 05 33 29" src="https://github.com/Naddybs/proof-of-concept/assets/144009698/a21fb59b-3ed4-4286-b17a-26c828e8445e">
