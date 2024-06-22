@@ -240,4 +240,34 @@ body {
 }
 ```
 
+***
+##  `Clientside scripting- musicplayer interaction`
+
+`Interactie toevoegen met JavaScript`
+
+`Deze JavaScript code zorgt ervoor dat je op de website audio kunt afspelen, pauzeren en het volume kan aanpassen via `
+`knoppen en een slider. Hieronder leg ik gedetailleerd uit hoe de code werkt.`
+
+```JavaScript 
+document.addEventListener("DOMContentLoaded", function() { ... });
+```
+`DOMContentLoaded EventListener:` Hiermee wordt gewacht totdat het document volledig is geladen voordat de binnenkant van de functie wordt uitgevoerd.
+
+`Variabelen definiëren`
+
+```JavaScript 
+const audio = document.getElementById("audio");
+const playPauseButton = document.getElementById("play-pause-button");
+const volumeControl = document.getElementById("volume");
+const volumeButton = document.getElementById("volume-button");
+let isPlaying = false;
+```
+
+- `Const` is een keyword om een constante variabele te declareren, die kan dus niet opnieuw worden toegewezen
+- `let` is een keyword om een variabele te declareren die wel opnieuw kan worden toegewezen.
+- Met de `document.getElementById` methode wordt een element geselecteerd op basis van zijn gegeven id
+
+In dit geval worden referenties naar de HTML elementen met de gegeven id's opgeslagen in de variabelen; audio, playPauseButton, volumeControl en volumeButton. 
+- De variabele isPlaying wordt gebruikt om bij te houden of de audio momenteel speelt (true) of niet (false)
+
 ## Progressive enhancement 
