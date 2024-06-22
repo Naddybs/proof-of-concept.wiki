@@ -11,5 +11,7 @@
 * `Nesting & semantiek:` Behoudt code structuur door het gebruik van nesting en elementen gebruiken met semantische waarde.
 ### Conventies
 * `Browsercompatibiliteit:` Zorg ervoor dat de website goed werkt in verschilende webbrowsers en op vercshilende devices door gebruik te maken van goede HTML CSS en JS. Hierbij de website testen op browserstack en mogelijke issues ontdekken en de website hierdoor verbeteren.
+* `Clientside scripting:`
+* `Code refactoring:`
 
 ## Progressive enhancement 
