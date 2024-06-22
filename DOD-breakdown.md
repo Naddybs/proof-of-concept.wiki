@@ -49,15 +49,12 @@ In de integratiefase heb ik verschillende technieken gebruikt om mijn website li
 
 ***
 
- Je toont aan dat je in de testfase verschillende methoden en technieken hebt ingezet om het ontwerp te testen en verbeteren
-Bewijslast:
-[Test fase](https://github.com/KaanKalmi/S12-proof-of-concept/wiki/Testen)
-Uitleg:
-Je kan in de test fase lezen welke tests ik heb gedaan, wat de resultaten zijn en ook hoe ze hebben bijgedragen aan het eindproduct.
+### `Je toont aan dat je in de testfase verschillende methoden en technieken hebt ingezet om het ontwerp te testen en verbeteren`
 
- De code staat op Github en heeft een live url
 Bewijslast:
-[De repository met code](https://github.com/KaanKalmi/S12-proof-of-concept)
-[Live URL](https://s12-proof-of-concept-95kt.onrender.com/)
-Uitleg:
-Valt niet veel uit te leggen hier, je hebt de repository link en de live URL...
+
+`Uitleg:`
+
+In de testfase heb ik verschillende methoden en technieken gebruikt om het ontwerp te testen en te verbeteren. In de documentatie kan je lezen welke tests zijn uitgevoerd, wat de resultaten waren en hoe deze hebben bijgedragen aan het eindproduct.
+
+
