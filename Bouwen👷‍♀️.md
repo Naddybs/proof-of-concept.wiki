@@ -15,7 +15,7 @@
 ### Conventies
 * `Browsercompatibiliteit:` Zorg ervoor dat de website goed werkt in verschilende webbrowsers en op vercshilende devices door gebruik te maken van goede HTML CSS en JS. Hierbij de website testen op browserstack en mogelijke issues ontdekken en de website hierdoor verbeteren.
 * `Consistente structuur & naamgeving:` Zorg ervoor dat de code netjes is gestructureerd met consistente inspringingen zodat het gemakkelijk is te lezen en te begrijpen. Zorg voor duidelijke logische benamingen aan classes en id's zodat het gemakkelijker is om te begrijpen waar elk element voor sttaat en hoe het wordt gebruikt ind e code.
-
+* `Comments:` Voeg commentaar toe aan de code om te verklaren/uit te leggen wat het doet. Dit helpt jou en andere om je code te begrijpen.
 ***
 ### `Ik heb allereerst een server opgezet en gestart. Hiervoor heb ik een paar stappen ondernomen`;
 * `Importeren van Express:`
