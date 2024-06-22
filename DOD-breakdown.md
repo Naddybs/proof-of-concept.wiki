@@ -1,11 +1,12 @@
 # `Definition of Done:`
 
-<ul><li>- [x] </li>`Je toont aan dat je in de analysefase verschillende methoden en technieken hebt ingezet om te inventariseren wat er moet gebeuren`</ul>
+### `Je toont aan dat je in de analysefase verschillende methoden en technieken hebt ingezet om te inventariseren wat er moet gebeuren`
 
 Bewijslast:
-[Analyse fase](https://github.com/KaanKalmi/S12-proof-of-concept/wiki/Analyse)
-Uitleg:
-Je ziet in de analyse fase dat ik gebruik heb gemaakt van de briefing, debriefing methode dat ons is voorgelegd. Ook heb ik van de BNR Guidelines een aantal punten meegenomen voor mijn project en heb ik mijn oplosrichtingen gedocumenteerd.
+link
+
+`Uitleg:`
+In de analysefase heb ik gebruik gemaakt van verschillende methoden en technieken om te analyseren wat er moest gebeuren. Ik heb de briefing en debriefing toegepast om duidelijkheid te krijgen over de projectdoelen en verwachtingen. Daarnaast heb ik een interface inventory gemaakt en hiervoor de BNR brandguide gebruikt om ervoor te zorgen dat mijn oplossing voldoet aan de huisstijl.
 
  Je toont aan dat je in de ontwerpfase verschillende methoden en technieken hebt ingezet die ervoor zorgen dat je precies weet wat je moet bouwen
 Bewijslast:
@@ -22,7 +23,7 @@ Je ziet een aantal prototypes en complexe code van sprint 12, hiermee laat ik du
  Je toont aan dat je in de integratiefase verschillende methoden en technieken hebt ingezet om je website live te zetten
 Bewijslast:
 [Integratie fase](https://github.com/KaanKalmi/S12-proof-of-concept/wiki/Integratie)
-Uitleg:
+`Uitleg:`
 Je kan een korte samenvatting lezen over hoe ik mijn site heb live gezet, wat ik heb geïnstalleerd via de terminal, en de API/DB die ik heb gebruikt.
 
  Je toont aan dat je in de testfase verschillende methoden en technieken hebt ingezet om het ontwerp te testen en verbeteren
