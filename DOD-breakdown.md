@@ -4,8 +4,8 @@
 
 Bewijslast:
 
-[Analyseren 🔍](https://github.com/Naddybs/proof-of-concept/wiki/Analyseren-%F0%9F%94%8D)]
-
+[Analyseren 🔍](https://github.com/Naddybs/proof-of-concept/wiki/Analyseren-%F0%9F%94%8D)
+[Interface audit & living styleguide](https://github.com/Naddybs/proof-of-concept/wiki/Interface-audit-&-living-styleguide)
 
 `Uitleg:`
 
