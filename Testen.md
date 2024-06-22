@@ -64,11 +64,32 @@ Nieuwsartikelen minder dominant gemaakt om de focus te verschuiven naar het hoof
 ***
 
 ## Performance
+Een goede performance van je website draagt bij aan een snelle en responsieve gebruikerservaring. Mijn website scoorde 85 op performance, dit waren de specifieke metingen:
 
 <img width="1435" alt="Schermafbeelding 2024-06-22 om 06 50 57" src="https://github.com/Naddybs/proof-of-concept/assets/144009698/161ef790-9b4c-4e08-83c7-9dfa371d0023">
 
+- First Contentful Paint: 0,6 s
+- Largest Contentful Paint: 2,7 s
+- Total Blocking Time: 0 ms
+- Cumulative Layout Shift: 0,001
+- Speed Index: 1,1 s
 
+Hoewel dit geen slechte score is kan ik deze dingen verbeteren:
+
+`Afbeeldingsoptimalisatie:` De testresultaten suggereren dat afbeeldingen grote impact hebben op de laadtijd van de pagina. Door afbeeldingen in moderne formaten te leveren en ze het juiste formaat te geven, kan de totale bestandsgrootte worden verkleind. Dit zal helpen om de laadtijd van de pagina te verbeteren, vooral op apparaten met een beperkte bandbreedte.
+
+`Tekstcompressie en bronoptimalisatie:` Het inschakelen van tekstcompressie en het verwijderen van bronnen die de weergave blokkeren, kan de laadtijd verder verkorten. Het optimaliseren van CSS en JavaScript door ongebruikte code te verwijderen en bestanden te verkleinen, zal ook bijdragen aan een snellere respons en een betere gebruikerservaring.
+
+
+***
 ## Toegankelijkheid
+Tijdens de toegankelijkheidstest behaalde de website een score van 80. Hoewel dit een goed resultaat is, kan ik deze dingen verbeteren:
+
+`Alt-teksten voor afbeeldingen:` Uit de test kwam naar voren dat sommige afbeeldingen geen alt-teksten hadden. Dit kan een belemmering vormen voor gebruikers die afhankelijk zijn van schermlezers.
+
+`Knoplabels en interactieve elementen:`Het toevoegen van beschrijvende labels aan knoppen en interactieve elementen zal de gebruikerservaring verbeteren, vooral voor gebruikers die afhankelijk zijn van toetsenbordnavigatie.
+
+
 <img width="1439" alt="Schermafbeelding 2024-06-22 om 06 51 28" src="https://github.com/Naddybs/proof-of-concept/assets/144009698/36083d5c-c58d-407e-b727-87003ebad4a7">
 
 <img width="1440" alt="Schermafbeelding 2024-06-13 om 14 26 16" src="https://github.com/Naddybs/proof-of-concept/assets/144009698/c6387d76-7732-4f1c-bc03-e666dcb3e1ae">
