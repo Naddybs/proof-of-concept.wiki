@@ -45,7 +45,9 @@ Link
 
 `Uitleg:`
 
-Je kan een korte samenvatting lezen over hoe ik mijn site heb live gezet, wat ik heb geïnstalleerd via de terminal, en de API/DB die ik heb gebruikt.
+In de integratiefase heb ik verschillende technieken gebruikt om mijn website live te zetten. De documentatie bevat een korte samenvatting van de stappen die ik heb genomen om de site live te zetten, incl de installatie van de benodigde software via de terminal.
+
+***
 
  Je toont aan dat je in de testfase verschillende methoden en technieken hebt ingezet om het ontwerp te testen en verbeteren
 Bewijslast:
