@@ -400,6 +400,13 @@ Bij het ontwerpen van mijn website heb ik rekening gehouden met PE. Ik wil ervoo
 
 
 
-3.
+3. `JavaScript functionaliteitsverbetering`
+- Doel: interactiviteit en gebruiksvriendelijkheid verbeteren. Met JavaScript heb ik de audioplayer verbeterd
 
 <img width="501" alt="Schermafbeelding 2024-06-22 om 05 33 29" src="https://github.com/Naddybs/proof-of-concept/assets/144009698/a21fb59b-3ed4-4286-b17a-26c828e8445e">
+
+Ik heb de functionaliteit toegevoegd om de audio te starten en te stoppen wanneer op de knop wordt gedrukt.
+- Ook heb ik een volumeregelaar toegevoegd waarmee de gebruiker de volume kan aanpassen
+- Visuele feedback, de knoppen veranderen van icoon (play/pause) afhankelijk van de status van de radio
+
+In de html code heb ik het standaard audio element toegevoegd. Dit bevat ingebouwde controls voor afspelen, pauzeren en volumeregeling, die werken zonder JavaScript. Door het gebruik van het standaard audio element met het controls attribuut heb ik ervoor gezorgd dat de kernfunctionaliteit van de website werkt zonder JavaScript. Dit is een belangrijk aspect van PE, omdat het ervoor zorgt dat de website toegankelijk en functioneel is voor veel gebruikers, ongeacht hun browserinstellingen.
