@@ -16,6 +16,9 @@
 
 ### 05-06-2024
 - hi-fi & lo-fi schetsen + breakdown met data
-- 
+
+### 06-06-2024
+- Server opgezet, benodigde dingen geinstalleerd, mappen gestructureerd  + succesvol gestart
+
 ### 07-06-2024
 - Code design review met teamgenoten en medestudenten
