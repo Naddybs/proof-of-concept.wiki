@@ -171,6 +171,89 @@ body {
 
 /* Andere CSS regels voor navigatie, hero section, music player, en articles section */
 ```
+`mediaqueries & nesting`
 
+```css
+@media (min-width: 768px) {
+    .skewed {
+        transform: skewY(20deg);
+    }
+    .hero h1 {
+        font-size: 4rem;
+    }  
+    .hero p {
+        font-size: 1.8rem;
+    }
+    #bb-logo {
+        right: 16em;
+    }
+    #beat-visualizer{
+        display: none;
+    }
+    .articles ul{
+        flex-wrap: wrap;
+        justify-content: center;
+
+    }
+}
+
+@media (min-width: 1024px) {
+    .skewed {
+        transform: skewY(0deg);
+    }
+    .hero h1 {
+        font-size: 4.5rem;
+        line-break: anywhere;
+        text-decoration: underline;
+    }
+    .hero p {
+        font-size: 2rem;
+    }
+    #bb-logo {
+        display: none;
+    }
+    #beat-visualizer{
+        display: none;
+    }
+    .articles ul{
+        flex-wrap: wrap;
+        justify-content: center;
+
+    }
+    #logo-white{
+        display: block;
+        width: 600px;
+        height: auto;
+        display: block;
+        position: relative;
+        bottom: 3.5em;
+        left: 28em;
+      
+    }
+    .musicplayer{
+        background-color: var(--primary-clr)
+    }
+    
+#play-pause-button:after {
+    content: "";
+    background-color: rgb(158 196 193);
+    width: 100%;
+    z-index: -1;
+    position: absolute;
+    height: 100%;
+    top: 7px;
+    left: 7px;
+    transition: 0.2s;
+} 
+.articles li {
+    width: calc(50% - 1rem); /* Twee kolommen met een kleine ruimte ertussen */
+}
+}
+@media (min-width: 1440px){
+   #logo-white{
+        left:42em;
+    }
+}
+```
 
 ## Progressive enhancement 
